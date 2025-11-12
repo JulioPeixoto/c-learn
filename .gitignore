@@ -1,0 +1,68 @@
+# Executables
+*.exe
+*.out
+programa # Nome do executável do nosso Makefile
+
+# Object files
+*.o
+*.obj
+
+# Build directories
+obj/
+bin/
+build/
+dist/
+
+# CMake related files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+_CPack_Packages/
+
+# Meson related files
+meson-private/
+meson-logs/
+builddir/ # Ou o nome do diretório de build que você usa
+
+# Visual Studio / IDE files (if applicable)
+*.aps
+*.bsc
+*.fbr
+*.fbr_err
+*.fbr_log
+*.ilk
+*.lib
+*.ncb
+*.orig
+*.pdb
+*.pch
+*.pgm
+*.resources
+*.res
+*.sbr
+*.sdf
+*.suo
+*.user
+*.ipch
+*.log
+*.VC.db
+*.VC.opendb
+*.vcxproj.user
+*.vcxproj.filters
+
+# Editor specific files
+# vim
+*.swp
+*.swo
+*.swn
+*.bak
+# emacs
+*~
+# Visual Studio Code
+.vscode/
+
+# MacOS specific files
+.DS_Store
